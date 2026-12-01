@@ -1,9 +1,0 @@
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-results/
-data/
-*.pt
-*.pth
-*.ckpt
