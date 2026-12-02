@@ -1,0 +1,5 @@
+train: images/train
+val: images/val
+test: images/test
+nc: 5
+names: [D10, D00, D20, Repair, D40]
